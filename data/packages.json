@@ -1,0 +1,402 @@
+[
+  {
+    "id": "1",
+    "title": "Economy Umrah Package",
+    "price": 48000,
+    "duration": "7 Days / 6 Nights",
+    "location": "Makkah, Madinah - Saudi Arabia",
+    "highlights": [
+      "Hotel stay in Makkah and Madinah",
+      "Comfortable airport and intercity transfers",
+      "Guided Ziyarat tours",
+      "Visa support and travel assistance",
+      "Selected meals during stay",
+      "Day-by-day itinerary planning"
+    ],
+    "hotelMakkah": "4-star hotel, 800m from Haram Sharif",
+    "hotelMadinah": "4-star hotel, 1.2km from Masjid Nabawi",
+    "tiers": [
+      {
+        "name": "Deluxe",
+        "priceExtra": 0,
+        "hotelMakkah": "4-star hotel, 800m from Haram Sharif",
+        "hotelMadinah": "4-star hotel, 1.2km from Masjid Nabawi"
+      },
+      {
+        "name": "Premium",
+        "priceExtra": 15000,
+        "hotelMakkah": "5-star hotel, 300m from Haram Sharif",
+        "hotelMadinah": "5-star hotel, 500m from Masjid Nabawi"
+      }
+    ],
+    "inclusions": [
+      "Umrah visa assistance",
+      "Round-trip flights",
+      "Accommodation in Makkah and Madinah",
+      "Airport and city transfers",
+      "Guided Ziyarat tours",
+      "Ground support throughout the trip"
+    ],
+    "exclusions": [
+      "Personal expenses",
+      "Laundry and room service",
+      "Extra meals outside the package",
+      "Travel insurance"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "ARRIVAL IN JEDDAH AND TRANSFER TO MAKKAH",
+        "description": "Arrive in Jeddah, complete immigration formalities, and meet our representative for a comfortable transfer to Makkah. After hotel check-in and rest, prepare spiritually for your Umrah journey.",
+        "sightseeing": ["Jeddah Airport Assistance", "Makkah Arrival Transfer"],
+        "meal": "Dinner Included",
+        "hotel": "4-star hotel, 800m from Haram Sharif"
+      },
+      {
+        "day": 2,
+        "title": "UMRAH PERFORMANCE IN MAKKAH",
+        "description": "Proceed for Umrah rituals with guidance from the tour coordinator. Perform Tawaf, Sa'i, and complete the sacred rites with ample personal time for prayers in Masjid al-Haram.",
+        "sightseeing": ["Masjid al-Haram", "Umrah Guidance"],
+        "meal": "Breakfast Included",
+        "hotel": "4-star hotel, 800m from Haram Sharif"
+      },
+      {
+        "day": 3,
+        "title": "IBADAH AND PERSONAL WORSHIP IN MAKKAH",
+        "description": "Spend the day in Makkah for individual worship, Quran recitation, and additional Tawaf. The group coordinator remains available for support and guidance.",
+        "sightseeing": ["Masjid al-Haram"],
+        "meal": "Breakfast Included",
+        "hotel": "4-star hotel, 800m from Haram Sharif"
+      },
+      {
+        "day": 4,
+        "title": "MAKKAH ZIYARAT TOUR",
+        "description": "Visit significant historical and religious sites around Makkah while learning their importance in Islamic history. Return to the hotel with time for evening prayers.",
+        "sightseeing": ["Jabal al-Noor", "Jannat al-Mualla", "Mina", "Arafat"],
+        "meal": "Breakfast Included",
+        "hotel": "4-star hotel, 800m from Haram Sharif"
+      },
+      {
+        "day": 5,
+        "title": "TRAVEL TO MADINAH",
+        "description": "After breakfast, travel comfortably to Madinah. Check into your hotel near Masjid Nabawi and spend the evening in prayers and reflection.",
+        "sightseeing": ["Intercity Transfer to Madinah", "Masjid Nabawi"],
+        "meal": "Breakfast Included",
+        "hotel": "4-star hotel, 1.2km from Masjid Nabawi"
+      },
+      {
+        "day": 6,
+        "title": "MADINAH ZIYARAT AND WORSHIP",
+        "description": "Explore key Ziyarat locations in Madinah and dedicate the rest of the day to prayers in Masjid Nabawi, including time for Salam at the Rawdah area subject to availability.",
+        "sightseeing": ["Masjid Quba", "Masjid Qiblatain", "Mount Uhud"],
+        "meal": "Breakfast Included",
+        "hotel": "4-star hotel, 1.2km from Masjid Nabawi"
+      },
+      {
+        "day": 7,
+        "title": "DEPARTURE",
+        "description": "Check out after breakfast and transfer to the airport for your onward flight with cherished memories of your Umrah journey.",
+        "sightseeing": ["Airport Transfer"],
+        "meal": "Breakfast Included",
+        "hotel": ""
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "title": "Deluxe Umrah Package",
+    "price": 75000,
+    "duration": "10 Days / 9 Nights",
+    "location": "Makkah, Madinah - Saudi Arabia",
+    "highlights": [
+      "Extended stay for relaxed ibadah",
+      "Hotels closer to Haram and Nabawi",
+      "Guided Makkah and Madinah Ziyarat",
+      "Curated meal plan",
+      "Comfortable long-distance transfers",
+      "Dedicated on-tour assistance"
+    ],
+    "hotelMakkah": "4-star hotel, 500m from Haram Sharif",
+    "hotelMadinah": "4-star hotel, 700m from Masjid Nabawi",
+    "tiers": [
+      {
+        "name": "Deluxe",
+        "priceExtra": 0,
+        "hotelMakkah": "4-star hotel, 500m from Haram Sharif",
+        "hotelMadinah": "4-star hotel, 700m from Masjid Nabawi"
+      },
+      {
+        "name": "Premium",
+        "priceExtra": 15000,
+        "hotelMakkah": "5-star hotel, 200m from Haram Sharif",
+        "hotelMadinah": "5-star hotel, 300m from Masjid Nabawi"
+      }
+    ],
+    "inclusions": [
+      "Umrah visa assistance",
+      "Round-trip flights",
+      "Accommodation in Makkah and Madinah",
+      "Airport and intercity transfers",
+      "Guided Ziyarat tours",
+      "Selected meals",
+      "Dedicated tour manager"
+    ],
+    "exclusions": [
+      "Personal expenses",
+      "Laundry and porterage",
+      "Extra meals outside the listed plan",
+      "Travel insurance"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "ARRIVAL AND TRANSFER TO MAKKAH",
+        "description": "Arrive in Saudi Arabia and meet our support team for airport formalities and transfer to Makkah. Settle into the hotel and prepare for the sacred days ahead.",
+        "sightseeing": ["Airport Meet and Greet", "Makkah Transfer"],
+        "meal": "Dinner Included",
+        "hotel": "4-star hotel, 500m from Haram Sharif"
+      },
+      {
+        "day": 2,
+        "title": "UMRAH RITUALS",
+        "description": "Perform your Umrah with full guidance and support. The day is planned to allow a calm and spiritually focused completion of all rituals.",
+        "sightseeing": ["Masjid al-Haram", "Umrah Guidance"],
+        "meal": "Breakfast Included",
+        "hotel": "4-star hotel, 500m from Haram Sharif"
+      },
+      {
+        "day": 3,
+        "title": "IBADAH IN MAKKAH",
+        "description": "Spend the day in devotion, attending prayers in the Haram and engaging in personal worship. Optional group guidance sessions are available.",
+        "sightseeing": ["Masjid al-Haram"],
+        "meal": "Breakfast Included",
+        "hotel": "4-star hotel, 500m from Haram Sharif"
+      },
+      {
+        "day": 4,
+        "title": "MAKKAH ZIYARAT",
+        "description": "Visit the sacred landmarks around Makkah and understand their historical significance through a guided tour.",
+        "sightseeing": ["Mina", "Arafat", "Jabal al-Noor", "Jannat al-Mualla"],
+        "meal": "Breakfast Included",
+        "hotel": "4-star hotel, 500m from Haram Sharif"
+      },
+      {
+        "day": 5,
+        "title": "FREE DAY FOR WORSHIP",
+        "description": "A full day reserved for individual ibadah, additional Tawaf, and spending time in the Haram at your own pace.",
+        "sightseeing": ["Masjid al-Haram"],
+        "meal": "Breakfast Included",
+        "hotel": "4-star hotel, 500m from Haram Sharif"
+      },
+      {
+        "day": 6,
+        "title": "TRANSFER TO MADINAH",
+        "description": "Check out after breakfast and travel to Madinah. On arrival, settle into your hotel and visit Masjid Nabawi for evening prayers.",
+        "sightseeing": ["Intercity Transfer", "Masjid Nabawi"],
+        "meal": "Breakfast Included",
+        "hotel": "4-star hotel, 700m from Masjid Nabawi"
+      },
+      {
+        "day": 7,
+        "title": "MADINAH ZIYARAT",
+        "description": "Visit renowned sites in and around Madinah with the group before returning for prayers and peaceful time in the Prophet's Mosque.",
+        "sightseeing": ["Masjid Quba", "Masjid Qiblatain", "Mount Uhud"],
+        "meal": "Breakfast Included",
+        "hotel": "4-star hotel, 700m from Masjid Nabawi"
+      },
+      {
+        "day": 8,
+        "title": "SPIRITUAL DAY IN MADINAH",
+        "description": "A relaxed day dedicated to worship, reflection, and prayers in Masjid Nabawi with assistance for group scheduling as needed.",
+        "sightseeing": ["Masjid Nabawi"],
+        "meal": "Breakfast Included",
+        "hotel": "4-star hotel, 700m from Masjid Nabawi"
+      },
+      {
+        "day": 9,
+        "title": "FINAL PRAYERS AND PREPARATION",
+        "description": "Spend the day in ibadah and make final preparations for departure while enjoying your last hours in Madinah.",
+        "sightseeing": ["Masjid Nabawi"],
+        "meal": "Breakfast Included",
+        "hotel": "4-star hotel, 700m from Masjid Nabawi"
+      },
+      {
+        "day": 10,
+        "title": "DEPARTURE",
+        "description": "Check out and transfer to the airport for your flight back home with team assistance through departure formalities.",
+        "sightseeing": ["Airport Transfer"],
+        "meal": "Breakfast Included",
+        "hotel": ""
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "title": "Premium Umrah Package",
+    "price": 95000,
+    "duration": "15 Days / 14 Nights",
+    "location": "Makkah, Madinah - Saudi Arabia",
+    "highlights": [
+      "Longer stay for a more immersive journey",
+      "Closer premium-category hotel options",
+      "Flexible worship schedule with support",
+      "Expanded Ziyarat experiences",
+      "Meals included on most days",
+      "Priority assistance throughout the trip"
+    ],
+    "hotelMakkah": "5-star hotel, 200m from Haram Sharif",
+    "hotelMadinah": "5-star hotel, 400m from Masjid Nabawi",
+    "tiers": [
+      {
+        "name": "Deluxe",
+        "priceExtra": 0,
+        "hotelMakkah": "5-star hotel, 200m from Haram Sharif",
+        "hotelMadinah": "5-star hotel, 400m from Masjid Nabawi"
+      },
+      {
+        "name": "Premium",
+        "priceExtra": 15000,
+        "hotelMakkah": "5-star luxury hotel, 100m from Haram Sharif",
+        "hotelMadinah": "5-star luxury hotel, 150m from Masjid Nabawi"
+      }
+    ],
+    "inclusions": [
+      "Umrah visa assistance",
+      "Round-trip flights",
+      "Premium accommodation in Makkah and Madinah",
+      "Airport and private intercity transfers",
+      "Guided Ziyarat tours",
+      "Selected meals",
+      "Dedicated tour manager",
+      "Priority on-ground support"
+    ],
+    "exclusions": [
+      "Personal expenses",
+      "Laundry and room upgrades",
+      "Special requests outside package scope",
+      "Travel insurance"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "ARRIVAL AND WELCOME ASSISTANCE",
+        "description": "Arrive in Saudi Arabia and receive priority support through formalities before your transfer to Makkah. Check in and rest ahead of your Umrah schedule.",
+        "sightseeing": ["Airport Assistance", "Makkah Transfer"],
+        "meal": "Dinner Included",
+        "hotel": "5-star hotel, 200m from Haram Sharif"
+      },
+      {
+        "day": 2,
+        "title": "UMRAH PERFORMANCE",
+        "description": "Perform Umrah with guided support and a well-paced schedule designed for comfort and focus. The rest of the day is open for ibadah.",
+        "sightseeing": ["Masjid al-Haram", "Umrah Guidance"],
+        "meal": "Breakfast Included",
+        "hotel": "5-star hotel, 200m from Haram Sharif"
+      },
+      {
+        "day": 3,
+        "title": "WORSHIP AND REFLECTION",
+        "description": "Dedicate the day to prayers, Quran recitation, and personal ibadah in the Haram with support available whenever needed.",
+        "sightseeing": ["Masjid al-Haram"],
+        "meal": "Breakfast Included",
+        "hotel": "5-star hotel, 200m from Haram Sharif"
+      },
+      {
+        "day": 4,
+        "title": "MAKKAH ZIYARAT TOUR",
+        "description": "Visit important landmarks of Makkah and deepen your understanding of the sacred history connected to the pilgrimage journey.",
+        "sightseeing": ["Mina", "Arafat", "Jabal al-Noor", "Jabal Thawr"],
+        "meal": "Breakfast Included",
+        "hotel": "5-star hotel, 200m from Haram Sharif"
+      },
+      {
+        "day": 5,
+        "title": "ADDITIONAL WORSHIP DAY",
+        "description": "A free day for Tawaf, prayers, and spiritual reflection with optional group guidance for maximising your stay in Makkah.",
+        "sightseeing": ["Masjid al-Haram"],
+        "meal": "Breakfast Included",
+        "hotel": "5-star hotel, 200m from Haram Sharif"
+      },
+      {
+        "day": 6,
+        "title": "COMMUNITY SESSION AND HARMAIN TIME",
+        "description": "Join an optional session with the group coordinator covering practical and spiritual guidance, followed by free time in the Haram.",
+        "sightseeing": ["Masjid al-Haram", "Group Guidance Session"],
+        "meal": "Breakfast Included",
+        "hotel": "5-star hotel, 200m from Haram Sharif"
+      },
+      {
+        "day": 7,
+        "title": "FINAL FULL DAY IN MAKKAH",
+        "description": "Use the day for worship and final visits in Makkah before preparing for travel to Madinah on the next day.",
+        "sightseeing": ["Masjid al-Haram"],
+        "meal": "Breakfast Included",
+        "hotel": "5-star hotel, 200m from Haram Sharif"
+      },
+      {
+        "day": 8,
+        "title": "TRANSFER TO MADINAH",
+        "description": "Travel in comfort from Makkah to Madinah and check into your hotel near Masjid Nabawi. Spend the evening in prayers.",
+        "sightseeing": ["Intercity Transfer", "Masjid Nabawi"],
+        "meal": "Breakfast Included",
+        "hotel": "5-star hotel, 400m from Masjid Nabawi"
+      },
+      {
+        "day": 9,
+        "title": "MADINAH ZIYARAT",
+        "description": "Explore the major sites of Madinah with a guided tour and return for prayers and personal time in Masjid Nabawi.",
+        "sightseeing": ["Masjid Quba", "Masjid Qiblatain", "Mount Uhud"],
+        "meal": "Breakfast Included",
+        "hotel": "5-star hotel, 400m from Masjid Nabawi"
+      },
+      {
+        "day": 10,
+        "title": "IBADAH IN MADINAH",
+        "description": "A day reserved for worship in Masjid Nabawi, personal reflection, and time for rest with a more relaxed pace.",
+        "sightseeing": ["Masjid Nabawi"],
+        "meal": "Breakfast Included",
+        "hotel": "5-star hotel, 400m from Masjid Nabawi"
+      },
+      {
+        "day": 11,
+        "title": "RAWDAH AND PERSONAL SCHEDULE",
+        "description": "Subject to availability and schedule, coordinate your visit timings and continue your worship plan with support from the tour team.",
+        "sightseeing": ["Masjid Nabawi", "Rawdah Scheduling Support"],
+        "meal": "Breakfast Included",
+        "hotel": "5-star hotel, 400m from Masjid Nabawi"
+      },
+      {
+        "day": 12,
+        "title": "REFLECTION AND LEARNING",
+        "description": "Spend the day in ibadah, revisiting meaningful places in Madinah and attending optional orientation or reflection sessions.",
+        "sightseeing": ["Masjid Nabawi", "Madinah Reflection Session"],
+        "meal": "Breakfast Included",
+        "hotel": "5-star hotel, 400m from Masjid Nabawi"
+      },
+      {
+        "day": 13,
+        "title": "LEISURELY WORSHIP DAY",
+        "description": "Another spiritually focused day with flexibility for prayer, rest, Quran recitation, and quiet time near Masjid Nabawi.",
+        "sightseeing": ["Masjid Nabawi"],
+        "meal": "Breakfast Included",
+        "hotel": "5-star hotel, 400m from Masjid Nabawi"
+      },
+      {
+        "day": 14,
+        "title": "FINAL PREPARATIONS",
+        "description": "Complete your final prayers in Madinah, prepare luggage, and receive departure guidance from the team.",
+        "sightseeing": ["Masjid Nabawi"],
+        "meal": "Breakfast Included",
+        "hotel": "5-star hotel, 400m from Masjid Nabawi"
+      },
+      {
+        "day": 15,
+        "title": "DEPARTURE",
+        "description": "Transfer to the airport for your return journey with team assistance through final travel formalities.",
+        "sightseeing": ["Airport Transfer"],
+        "meal": "Breakfast Included",
+        "hotel": ""
+      }
+    ]
+  }
+]

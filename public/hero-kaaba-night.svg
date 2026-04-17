@@ -1,0 +1,60 @@
+<svg width="1600" height="1100" viewBox="0 0 1600 1100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1100" fill="#061310"/>
+  <rect width="1600" height="1100" fill="url(#skyGlow)"/>
+  <g opacity="0.75">
+    <circle cx="122" cy="132" r="2" fill="#F3DB95"/>
+    <circle cx="246" cy="184" r="1.5" fill="#E8D28E"/>
+    <circle cx="380" cy="122" r="2.2" fill="#F3DB95"/>
+    <circle cx="562" cy="96" r="1.8" fill="#E8D28E"/>
+    <circle cx="728" cy="170" r="1.7" fill="#F3DB95"/>
+    <circle cx="934" cy="136" r="2.4" fill="#F3DB95"/>
+    <circle cx="1148" cy="188" r="1.6" fill="#E8D28E"/>
+    <circle cx="1318" cy="112" r="2.1" fill="#F3DB95"/>
+    <circle cx="1460" cy="172" r="1.9" fill="#E8D28E"/>
+  </g>
+  <g opacity="0.22">
+    <path d="M0 850C147 786 290 756 429 760C607 765 708 854 860 864C1046 876 1228 776 1600 708V1100H0V850Z" fill="url(#horizonGlow)"/>
+  </g>
+  <g opacity="0.18">
+    <path d="M0 920C178 870 341 842 500 850C705 861 821 956 1002 956C1188 956 1336 886 1600 810V1100H0V920Z" fill="#0F6D5B"/>
+  </g>
+  <g filter="url(#kaabaShadow)">
+    <rect x="610" y="420" width="392" height="360" rx="12" fill="#090E0D"/>
+    <rect x="628" y="450" width="356" height="126" rx="8" fill="#111A18"/>
+    <rect x="628" y="450" width="356" height="22" fill="#C8A951"/>
+    <rect x="628" y="500" width="356" height="10" fill="#E9D89F" opacity="0.18"/>
+    <rect x="628" y="540" width="356" height="6" fill="#E9D89F" opacity="0.12"/>
+    <rect x="720" y="598" width="98" height="142" rx="8" fill="#0A0F0E"/>
+    <rect x="736" y="616" width="66" height="18" rx="3" fill="#C8A951"/>
+    <rect x="736" y="648" width="66" height="74" rx="3" fill="#131B19"/>
+  </g>
+  <g opacity="0.92">
+    <path d="M342 832C452 780 597 748 792 748C988 748 1138 782 1252 836" stroke="#F1E0A4" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 14"/>
+    <path d="M292 876C427 822 593 794 792 794C992 794 1156 826 1294 882" stroke="#E8D28E" stroke-width="2" stroke-linecap="round" stroke-dasharray="1 16" opacity="0.66"/>
+  </g>
+  <g opacity="0.14">
+    <circle cx="800" cy="488" r="184" fill="#C8A951"/>
+    <circle cx="800" cy="488" r="248" fill="#0F6D5B"/>
+  </g>
+  <defs>
+    <radialGradient id="skyGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(800 140) rotate(90) scale(540 920)">
+      <stop stop-color="#133A33"/>
+      <stop offset="0.38" stop-color="#0A1E1A"/>
+      <stop offset="1" stop-color="#04100E"/>
+    </radialGradient>
+    <radialGradient id="horizonGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(800 850) rotate(90) scale(190 640)">
+      <stop stop-color="#D8BF76"/>
+      <stop offset="1" stop-color="#0F6D5B" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="kaabaShadow" x="560" y="380" width="492" height="450" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="18"/>
+      <feGaussianBlur stdDeviation="25"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0.109804 0 0 0 0 0.0941176 0 0 0 0.55 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_2"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_2" result="shape"/>
+    </filter>
+  </defs>
+</svg>
